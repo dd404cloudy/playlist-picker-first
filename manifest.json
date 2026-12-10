@@ -1,0 +1,10 @@
+[
+  {
+    "name": "Playlist Picker First",
+    "description": "Open the playlist picker directly without automatically adding songs to Liked Songs.",
+    "preview": "preview.png",
+    "main": "playlist-picker-first.js",
+    "readme": "README.md",
+    "tags": ["playlists", "library", "quality-of-life"]
+  }
+]
